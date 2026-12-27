@@ -1,0 +1,3 @@
+instances used: 20000  skipped (a vertex without good index): 12738  improper colourings: 0
+control (index chosen without the condition), improper colourings: 21522
+ALL CHECKS PASSED

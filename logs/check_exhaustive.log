@@ -1,0 +1,5 @@
+edges uv with H(u)=H(v), H proper on G_F: 85860  violations of the claim: 0
+control 1, the hypothesis on F(v) dropped, violations: 85860
+control 2, one representative left out, violations: 72180
+control 3, H not proper on G_F, violations: 241920
+ALL CHECKS PASSED
